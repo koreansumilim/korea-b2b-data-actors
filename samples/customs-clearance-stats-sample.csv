@@ -1,0 +1,21 @@
+recordType,period,hsk,countryNameEn,tradeDirection,exportUsd,importUsd,tradeBalanceUsd,valueUsd,totalValueUsd
+hs-country,2026-01,8542,United States of America,,987654321,123456789,864197532,,
+hs-country,2026-01,8542,China,,1876543210,654321987,1222221223,,
+hs-country,2026-02,8542,United States of America,,912345678,112345678,800000000,,
+hs-country,,,,,3776543209,890124454,2886418755,,
+hs,2026-01,8542,,,987654321,123456789,864197532,,
+hs,2026-02,8542,,,912345678,112345678,800000000,,
+country,2026-01,,United States of America,,987654321,123456789,864197532,,
+country,2026-01,,China,,1876543210,654321987,1222221223,,
+overall,2026-01,,,,3456789012,1306789012,2150000000,,
+overall,2026-02,,,,3600000000,1300000000,2300000000,,
+commodity-country,2026-01,,Hong Kong,export,,,,4645,
+commodity-country,2026-01,,United States of America,import,,,,150000,
+provisional-10day,2026-12,,,export,,,,,150000000
+provisional-10day,2026-12,,,export,,,,,320000000
+provisional-10day,2026-11,,,export,,,,,510000000
+provisional-10day,2026-12,,,export,,,,,150000000
+provisional-10day,2026-12,,,export,,,,,320000000
+provisional-10day,2026-12,,,import,,,,,140000000
+provisional-10day,2026-12,,,import,,,,,290000000
+provisional-10day,2026-12,,,import,,,,,140000000
