@@ -1,0 +1,21 @@
+recordType,period,dimension,entityNameEn,direction,exportValueUsd,importValueUsd,tradeBalanceUsd,valueUsd
+continent-trade,2026-11,continent,Asia,both,34200000000,27100000000,7100000000,
+continent-trade,2026-11,continent,North America,both,12150000000,6300000000,5850000000,
+continent-trade,2026-11,continent,Europe,both,9950000000,7250000000,2700000000,
+continent-trade,2026-10,continent,Asia,both,33500000000,26800000000,6700000000,
+continent-trade,2026-10,continent,North America,both,12400000000,6100000000,6300000000,
+continent-trade,2026-10,continent,Europe,both,9800000000,7400000000,2400000000,
+bloc-trade,2026-11,economic-bloc,OECD,both,22100000000,15900000000,6200000000,
+bloc-trade,2026-11,economic-bloc,European Union (EU),both,5560000000,5850000000,-290000000,
+bloc-trade,2026-11,economic-bloc,ASEAN,both,6050000000,3300000000,2750000000,
+bloc-trade,2026-10,economic-bloc,OECD,both,21800000000,15600000000,6200000000,
+bloc-trade,2026-10,economic-bloc,European Union (EU),both,5400000000,5730000000,-330000000,
+bloc-trade,2026-10,economic-bloc,ASEAN,both,5900000000,3200000000,2700000000,
+kind-trade,2026-11,trade-kind,General export,export,,,,35880120000
+kind-trade,2026-11,trade-kind,General import (domestic use),import,,,,28750000000
+kind-trade,2026-11,trade-kind,General import (for foreign-currency earning),import,,,,18650000000
+kind-trade,2026-11,trade-kind,Export from bonded factory,export,,,,2301660000
+kind-trade,2026-11,trade-kind,Import from bonded factory (taxed on product),import,,,,1448700000
+kind-trade,2026-11,trade-kind,Export from free trade zone,export,,,,1205400000
+kind-trade,2026-11,trade-kind,Goods brought into a bonded factory for export,import,,,,918300000
+kind-trade,2026-11,trade-kind,Export from integrated bonded area,export,,,,655800000
