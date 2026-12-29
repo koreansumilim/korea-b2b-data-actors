@@ -1,0 +1,5 @@
+cas,keNumber,nameEn,signalWord,pictograms,hCodes
+000-00-0,KE-90001,Sample solvent A (illustrative),Danger,GHS02; GHS07; GHS08,H226; H302; H351
+000-01-1,KE-90002,Sample monomer B (illustrative),Danger,GHS06; GHS08,H330; H350; H340; H315
+000-02-2,KE-90003,Sample catalyst C (illustrative),,,
+000-03-3,KE-90004,Sample preservative D (illustrative),Warning,GHS07,H317; H319
