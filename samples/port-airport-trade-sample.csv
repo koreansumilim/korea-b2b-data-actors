@@ -1,0 +1,21 @@
+recordType,period,entityNameEn,portNameEn,sidoNameEn,customsOfficeNameEn,exportValueUsd,importValueUsd,tradeBalanceUsd
+port-trade,2026-11,Busan Port,Busan Port,,,9123456789,8123456789,1000000000
+port-trade,2026-11,Incheon International Airport,Incheon International Airport,,,5555555555,4444444444,1111111111
+port-trade,2026-11,Incheon Port,Incheon Port,,,3333333333,3333333300,33
+port-trade,2026-11,Gimpo International Airport,Gimpo International Airport,,,1111111111,1222222222,-111111111
+port-trade,2026-10,Busan Port,Busan Port,,,8900000000,7900000000,1000000000
+port-trade,2026-10,Incheon International Airport,Incheon International Airport,,,5400000000,4300000000,1100000000
+port-trade,2026-10,Incheon Port,Incheon Port,,,3200000000,3200000000,0
+port-trade,2026-10,Gimpo International Airport,Gimpo International Airport,,,1080000000,1180000000,-100000000
+port-trade,,,,,,37703456788,33703456755,4000000033
+sido-trade,2026,Seoul,,Seoul,,52000000000,125000000000,-73000000000
+sido-trade,2026,Gyeonggi-do,,Gyeonggi-do,,61000000000,98000000000,-37000000000
+sido-trade,2026,Busan,,Busan,,21000000000,23000000000,-2000000000
+sido-trade,2026,Chungcheongbuk-do,,Chungcheongbuk-do,,15000000000,8000000000,7000000000
+sido-trade,,,,,,149000000000,254000000000,-105000000000
+customs-trade,2026-11,Busan Customs,,,Busan Customs,9123456789,8123456789,1000000000
+customs-trade,2026-11,Incheon Airport Customs,,,Incheon Airport Customs,5555555555,4444444444,1111111111
+customs-trade,2026-11,Incheon Customs (Incheon Port),,,Incheon Customs (Incheon Port),3210000000,3450000000,-240000000
+customs-trade,2026-11,Seoul Customs,,,Seoul Customs,2870000000,2980000000,-110000000
+customs-trade,2026-10,Busan Customs,,,Busan Customs,8900000000,7900000000,1000000000
+customs-trade,2026-10,Incheon Airport Customs,,,Incheon Airport Customs,5400000000,4300000000,1100000000
