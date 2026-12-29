@@ -1,0 +1,21 @@
+recordType,period,sidoNameEn,hsCode,hsNameEn,natureNameEn,direction,exportValueUsd,importValueUsd
+sido-item-trade,2026,Seoul,85,"Chapter 85 Electrical machinery and equipment and parts thereof; sound recorders and reproducers, television image and sound recorders and reproducers, and parts and accessories of such articles",,both,9800000000,5100000000
+sido-item-trade,2026,Seoul,84,"Nuclear reactors, boilers, machinery and mechanical appliances; parts thereof",,both,6200000000,4300000000
+sido-item-trade,2025,Seoul,85,"Chapter 85 Electrical machinery and equipment and parts thereof; sound recorders and reproducers, television image and sound recorders and reproducers, and parts and accessories of such articles",,both,9100000000,4800000000
+sido-item-trade,2025,Seoul,84,"Nuclear reactors, boilers, machinery and mechanical appliances; parts thereof",,both,5800000000,4000000000
+sido-item-trade,2026,Gyeonggi-do,85,"Chapter 85 Electrical machinery and equipment and parts thereof; sound recorders and reproducers, television image and sound recorders and reproducers, and parts and accessories of such articles",,both,15200000000,7300000000
+sido-item-trade,2026,Gyeonggi-do,84,"Nuclear reactors, boilers, machinery and mechanical appliances; parts thereof",,both,9400000000,3600000000
+sido-item-trade,2025,Gyeonggi-do,85,"Chapter 85 Electrical machinery and equipment and parts thereof; sound recorders and reproducers, television image and sound recorders and reproducers, and parts and accessories of such articles",,both,14000000000,6800000000
+sido-item-trade,2025,Gyeonggi-do,84,"Nuclear reactors, boilers, machinery and mechanical appliances; parts thereof",,both,8900000000,3400000000
+sido-item-trade,,Seoul,,,,both,52000000000,125000000000
+sido-item-trade,,Seoul,,,,both,48000000000,118000000000
+sido-item-trade,,Gyeonggi-do,,,,both,61000000000,98000000000
+sido-item-trade,,Gyeonggi-do,,,,both,57000000000,92000000000
+sido-nature-trade,2026,Seoul,,,2. Raw materials,import,,
+sido-nature-trade,2026,Seoul,,,3. Capital goods,import,,
+sido-nature-trade,2026,Seoul,,,4. Heavy and chemical industry goods,export,,
+sido-nature-trade,2026,Seoul,,,1. Consumer goods,import,,
+sido-nature-trade,2026,Seoul,,,3. Light industry goods,export,,
+sido-nature-trade,2026,Seoul,,,2. Raw materials and fuels,export,,
+sido-nature-trade,2026,Seoul,,,1. Food and direct consumer goods,export,,
+sido-nature-trade,2025,Seoul,,,4. Heavy and chemical industry goods,export,,
